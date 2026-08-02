@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Para Ti ❤️</title>
+
+    <meta name="theme-color" content="#0D0D0D">
+
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" href="assets/icons/favicon.png">
+
+</head>
+
+<body>
+
+    <!-- Partículas -->
+    <div id="particles"></div>
+
+    <!-- Bienvenida -->
+    <section id="welcome">
+
+        <div class="container">
+
+            <h1>Feliz Día de la Novia ❤️</h1>
+
+            <p class="subtitle">
+                Tengo un pequeño regalo para ti...
+            </p>
+
+            <p class="hint">
+                Toca el regalo
+            </p>
+
+            <div id="gift">
+
+    <div class="gift-light"></div>
+
+    <div class="lid"></div>
+
+    <div class="box"></div>
+
+    <div class="ribbon vertical"></div>
+
+    <div class="ribbon horizontal"></div>
+
+    <div class="bow"></div>
+
+    <div class="giftGlow"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Presentación -->
+
+    <section id="story" class="hidden">
+
+    <div id="storyBackground"></div>
+
+    <img
+        id="storyImage"
+        src=""
+        alt="Nuestra historia">
+
+    <div class="overlay"></div>
+
+    <div id="storyText"></div>
+
+    </section>
+
+    <!-- Carta -->
+
+    <section id="letter" class="hidden">
+
+    <div id="envelope">
+
+        <div class="cover"></div>
+
+        <div class="heartSeal">❤️</div>
+
+        <div class="letterPaper">
+
+    <h2>Para Ti ❤️</h2>
+
+    <div id="letterText"></div>
+
+    <p id="continue">
+        Toca la carta para continuar ✨
+    </p>
+
+    <button id="nextButton" class="hidden">
+        Una última sorpresa ❤️
+    </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Escena Final -->
+
+    <section id="finalScene" class="hidden">
+
+        <canvas id="stars"></canvas>
+
+        <div id="finalMessage">
+
+    <h1>Te Amo ❤️</h1>
+
+    <p>
+        Gracias por hacer mi vida más bonita.
+    </p>
+
+    <p id="lastPhrase">
+        Siempre serás mi lugar favorito. ❤️
+    </p>
+
+        </div>
+
+    </section>
+
+    <!-- Audio -->
+
+    <audio
+        id="music"
+        preload="auto">
+
+        <source
+            src="assets/audio/musica.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <audio
+        id="clickSound"
+        preload="auto">
+
+        <source
+            src="assets/audio/click.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <audio
+        id="openSound"
+        preload="auto">
+
+        <source
+            src="assets/audio/open.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <!-- Confeti -->
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- Corazones -->
+
+    <div id="hearts"></div>
+
+    <!-- Script -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

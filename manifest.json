@@ -1,0 +1,9 @@
+{
+  "name":"Para Ti ❤️",
+  "short_name":"Para Ti",
+  "display":"standalone",
+  "background_color":"#0D0D0D",
+  "theme_color":"#0D0D0D",
+  "start_url":"./",
+  "icons":[]
+}
